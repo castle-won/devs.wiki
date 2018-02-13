@@ -14,7 +14,9 @@ https://www.inflearn.com/course/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EA%B0%95%EC%A2%8C/
 * 파이썬+루비 생활코딩<br/>
 https://opentutorials.org/course/1750
 * 지옥에서온 GIT 생활코딩 <br/>
-https://opentutorials.org/course/2708
+https://opentutorials.org/course/2708_
+* ReactJS - Nomad academy
+https://academy.nomadcoders.co/
 
 ## 구직정보
 * 주니어 개발자를 위한 취업 정보<br/>
