@@ -21,3 +21,11 @@ https://academy.nomadcoders.co/
 ## 구직정보
 * 주니어 개발자를 위한 취업 정보<br/>
 https://github.com/jojoldu/junior-recruit-scheduler/blob/master/README.md
+
+## Web Programming 관련
+* 웹 프론트엔드<br/>
+https://github.com/kkddeerr/devs_web_frontend.git
+* 웹 백엔드<br/>
+https://github.com/kkddeerr/devs_web_backend.git
+
+
