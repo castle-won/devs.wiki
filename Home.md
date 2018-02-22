@@ -24,8 +24,7 @@ https://github.com/jojoldu/junior-recruit-scheduler/blob/master/README.md
 
 ## Web Programming 관련
 * 웹 프론트엔드<br/>
-https://github.com/kkddeerr/devs_web_frontend.git
+[프론트엔드 공유소](https://github.com/castle-won/devs/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B3%B5%EC%9C%A0%EC%86%8C)
 * 웹 백엔드<br/>
-https://github.com/kkddeerr/devs_web_backend.git
 
 
