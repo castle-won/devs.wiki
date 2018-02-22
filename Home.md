@@ -22,7 +22,7 @@ https://academy.nomadcoders.co/
 * 주니어 개발자를 위한 취업 정보<br/>
 https://github.com/jojoldu/junior-recruit-scheduler/blob/master/README.md
 
-## Web Programming 관련
+## 웹 프로그래밍
 * 웹 프론트엔드<br/>
 [프론트엔드 공유소](https://github.com/castle-won/devs/wiki/FEE(Front-End-Engineering))
 * 웹 백엔드<br/>
