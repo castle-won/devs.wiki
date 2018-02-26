@@ -5,22 +5,16 @@
 ***
 
 ## 개발관련정보
-* 웹개발자 로드맵<br/>
-https://github.com/devJang/developer-roadmap
+* [웹개발자 로드맵](https://github.com/devJang/developer-roadmap)
 
 ## 강의정보
-* 파이썬 인프런<br/>
-https://www.inflearn.com/course/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EA%B0%95%EC%A2%8C/
-* 파이썬+루비 생활코딩<br/>
-https://opentutorials.org/course/1750
-* 지옥에서온 GIT 생활코딩 <br/>
-https://opentutorials.org/course/2708
-* ReactJS - Nomad academy <br/>
-https://academy.nomadcoders.co/
+* [파이썬 인프런](https://www.inflearn.com/course/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EA%B0%95%EC%A2%8C/)<br/>
+* [파이썬+루비 생활코딩](https://opentutorials.org/course/1750)<br/>
+* [지옥에서온 GIT 생활코딩](https://opentutorials.org/course/2708)<br/>
+* [ReactJS - Nomad academy](https://academy.nomadcoders.co/)<br/>
 
 ## 구직정보
-* 주니어 개발자를 위한 취업 정보<br/>
-https://github.com/jojoldu/junior-recruit-scheduler/blob/master/README.md
+* [주니어 개발자를 위한 취업 정보](https://github.com/jojoldu/junior-recruit-scheduler/blob/master/README.md)<br/>
 
 ## 웹 프로그래밍
 * 웹 프론트엔드<br/>
