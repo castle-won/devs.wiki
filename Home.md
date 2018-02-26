@@ -26,5 +26,5 @@ https://github.com/jojoldu/junior-recruit-scheduler/blob/master/README.md
 * 웹 프론트엔드<br/>
 [프론트엔드 공유소](https://github.com/castle-won/devs/wiki/FES(Front-End-Share))
 * 웹 백엔드<br/>
-[프론트엔드 공유소](https://github.com/castle-won/devs/wiki/FES(Back-End-Share))
+[백엔드 공유소](https://github.com/castle-won/devs/wiki/FEB(Back-End-Share))
 
