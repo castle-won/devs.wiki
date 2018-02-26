@@ -1,8 +1,6 @@
 ## 프론트엔드 공유소
 ### 자바스크립트
-[ES5, ES6 비교](http://es6-features.org/ )</br>
-### Angular
-</br>
-### React
-</br>
+[ES5, ES6 비교](http://es6-features.org/ )<br/>
+### Angular <br/>
+### React <br/>
 ### Vue
