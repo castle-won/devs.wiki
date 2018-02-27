@@ -20,5 +20,5 @@
 * 웹 프론트엔드<br/>
 [프론트엔드 공유소](https://github.com/castle-won/devs/wiki/FES(Front-End-Share))
 * 웹 백엔드<br/>
-[백엔드 공유소](https://github.com/castle-won/devs/wiki/FEB(Back-End-Share))
+[백엔드 공유소](https://github.com/castle-won/devs/wiki/BES(Back-End-Share))
 
