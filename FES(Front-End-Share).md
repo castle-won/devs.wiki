@@ -14,4 +14,4 @@
 
 ### Vue
 ['Do it! Vue.js 입문' 출간 기념 공개 세미나 정리본](https://docs.google.com/document/d/13AY_RW-Kpt4AbJS5Yw0fYldQaXjr4WJAKVn-mlmB9f8/edit?usp=sharing)<br/>
-[official guide - Vue.js](https://vuejs.org/v2/guide/)
+[Official Page - Vue.js](https://vuejs.org/v2/guide/)
