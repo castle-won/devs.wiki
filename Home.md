@@ -6,7 +6,7 @@
 
 ## 개발관련정보
 * [웹개발자 로드맵](https://github.com/devJang/developer-roadmap)
-* [[프론트엔드 문제은행]](https://github.com/h5bp/Front-end-Developer-Interview-Questions/blob/master/Translations/Korean/README.md)
+* [프론트엔드 문제은행](https://github.com/h5bp/Front-end-Developer-Interview-Questions/blob/master/Translations/Korean/README.md)
 
 ## 강의정보
 * [파이썬 인프런](https://www.inflearn.com/course/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EA%B0%95%EC%A2%8C/)<br/>
